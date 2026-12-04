@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colance | Production, Events, Shoots &amp; Post-production</title>
+<meta name="description" content="Colance is a production house for ad films, brand shoots, event coverage and post-production.">
+<meta property="og:title" content="Colance | Production, Events, Shoots &amp; Post-production">
+<meta property="og:description" content="We shoot it. We cover it. We cut it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230A0A0A'/%3E%3Cpath d='M76.21 68.35 A32 32 0 1 1 76.21 31.65' fill='none' stroke='%23F5F5F3' stroke-width='16'/%3E%3Cline x1='33' y1='38.1' x2='14.8' y2='25.4' stroke='%230A0A0A' stroke-width='3.4'/%3E%3Ccircle cx='82' cy='50' r='9.9' fill='%23FF3B30'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0A0A0A} a{color:#F5F5F3;text-decoration:none;transition:color .2s} a:hover{color:#FF3B30}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px} .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .25s,background .25s,color .25s,border-color .25s} .btn:hover{transform:translateY(-2px)}
+.btn-red:hover{background:#F5F5F3 !important;color:#0A0A0A !important} .btn-line:hover{border-color:#FF3B30 !important;color:#FF3B30}
+input,textarea{font-family:Poppins,sans-serif;font-size:15px;color:#F5F5F3;background:#0E0E10;border:1px solid #2A2A2E;border-radius:12px;padding:14px 16px;box-sizing:border-box;width:100%;transition:border-color .2s} input:focus,textarea:focus{outline:none;border-color:#FF3B30}
+@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}} .rec{animation:blink 1.4s steps(1) infinite}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}} .rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes draw{from{stroke-dashoffset:162}to{stroke-dashoffset:0}} @keyframes fadein{from{opacity:0}to{opacity:1}} @keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.2)}100%{transform:scale(1)}}
+.c-arc{stroke-dasharray:162;animation:draw 1.2s .3s cubic-bezier(.2,.7,.2,1) both} .c-cut{animation:fadein .2s 1.5s both} .c-dot{transform-origin:82px 50px;animation:pop .45s 1.7s both,blink 1.4s 2.4s steps(1) infinite}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}} .marquee{display:flex;width:max-content;animation:marquee 28s linear infinite} .marquee:hover{animation-play-state:paused}
+.card{transition:transform .35s,border-color .35s,background .35s;position:relative;overflow:hidden} .card:hover{transform:translateY(-6px);border-color:#FF3B30 !important;background:#151517 !important}
+.card .bar{position:absolute;left:0;top:0;height:3px;width:0;background:#FF3B30;transition:width .45s} .card:hover .bar{width:100%} .card:hover .num{color:#FF3B30 !important}
+.tile .img{transition:transform .6s cubic-bezier(.2,.7,.2,1)} .tile:hover .img{transform:scale(1.04)} .tile .ov{opacity:0;transition:opacity .35s} .tile:hover .ov{opacity:1}
+.frame:hover .brk{transform:scale(.94)} .brk{transition:transform .4s}
+@supports (animation-timeline: view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}}
+@media (max-width:720px){.hide-sm{display:none !important}.hero-h{font-size:46px !important}.h2{font-size:38px !important}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+
+.step{text-align:left;background:#111113;border:1px solid #1F1F23;border-radius:16px;padding:20px;color:#F5F5F3;font-family:Poppins,sans-serif;cursor:pointer;transition:background .3s,border-color .3s}
+.step.on{background:#1A1214;border-color:#FF3B30}.st-time{display:block;margin:0 0 8px;font-size:13px;color:#8E8E8E;letter-spacing:.08em;font-weight:600}.step.on .st-time{color:#FF3B30}
+.st-title{display:block;margin:0 0 8px;font-size:19px;font-weight:600}.st-text{display:block;font-size:14px;line-height:1.55;color:#A8A8A8}
+.pill{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #3A3A3F;background:transparent;color:#D0D0D0;font-family:Poppins,sans-serif;font-size:14px;font-weight:500;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.pill.on{background:#FF3B30;border-color:#FF3B30;color:#fff}
+</style>
+
+</head>
+<body>
+<div style="font-family: Poppins, sans-serif; background: #0A0A0A; color: #F5F5F3; min-height: 100vh; overflow-x: hidden">
+
+<header style="border-bottom: 1px solid #1C1C1F">
+<nav class="wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; padding-top: 22px; padding-bottom: 22px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px" aria-label="Colance home">
+<svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><path d="M76.21 68.35 A32 32 0 1 1 76.21 31.65" fill="none" stroke="#F5F5F3" stroke-width="16"></path><line x1="33" y1="38.1" x2="14.8" y2="25.4" stroke="#0A0A0A" stroke-width="3.4"></line><circle cx="82" cy="50" r="9.9" fill="#FF3B30" class="rec"></circle></svg>
+<span style="font-size: 26px; font-weight: 600; letter-spacing: -0.035em">colance</span>
+</a>
+<div style="display: flex; align-items: center; gap: 30px; flex-wrap: wrap; font-size: 15px; font-weight: 500">
+<a href="#services" class="hide-sm">Services</a>
+<a href="#work" class="hide-sm">Work</a>
+<a href="#process" class="hide-sm">Process</a>
+<a href="#contact" class="btn btn-red" style="background: #FF3B30; color: #FFFFFF">Let&#39;s roll</a>
+</div>
+</nav>
+</header>
+
+<section id="top" class="wrap" style="padding-top: 72px; padding-bottom: 80px">
+<div class="rise" style="display: flex; align-items: center; gap: 14px; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; margin-bottom: 36px">
+<span class="rec" style="width: 12px; height: 12px; border-radius: 50%; background: #FF3B30; display: inline-block"></span>
+<span>REC</span><span style="color: #8E8E8E; font-weight: 500; letter-spacing: 0.06em; font-variant-numeric: tabular-nums"><span class="tc">00:00:24:00</span></span>
+</div>
+<h1 class="hero-h" style="margin: 0; font-size: 92px; line-height: 1.02; font-weight: 600; letter-spacing: -0.04em; max-width: 1000px">
+<span class="rise" style="display: block; animation-delay: .1s">We shoot it.</span>
+<span class="rise" style="display: block; animation-delay: .25s">We cover it.</span>
+<span class="rise" style="display: block; animation-delay: .4s">We <span style="color: #FF3B30">cut</span> it.</span>
+</h1>
+<p class="rise" style="margin: 32px 0 0; font-size: 20px; line-height: 1.6; color: #A8A8A8; max-width: 620px; animation-delay: .55s">Colance is a production house for ad films, brand shoots, event coverage and post-production. One team, from the first idea to the final export.</p>
+<div class="rise" style="display: flex; gap: 16px; flex-wrap: wrap; margin-top: 40px; animation-delay: .7s">
+<a href="#contact" class="btn btn-red" style="background: #FF3B30; color: #FFFFFF"><span class="rec" style="width: 9px; height: 9px; border-radius: 50%; background: #FFFFFF; display: inline-block"></span>Let&#39;s roll</a>
+<a href="#work" class="btn btn-line" style="border: 1px solid #3A3A3F; color: #F5F5F3">See our work</a>
+</div>
+
+<div class="frame rise" style="margin-top: 80px; position: relative; aspect-ratio: 16 / 9; background: #111113; border-radius: 20px; overflow: hidden; display: flex; align-items: center; justify-content: center; animation-delay: .85s">
+<span class="brk" style="position: absolute; top: 24px; left: 24px; width: 48px; height: 48px; border-top: 3px solid #F5F5F3; border-left: 3px solid #F5F5F3; transform-origin: top left"></span>
+<span class="brk" style="position: absolute; top: 24px; right: 24px; width: 48px; height: 48px; border-top: 3px solid #F5F5F3; border-right: 3px solid #F5F5F3; transform-origin: top right"></span>
+<span class="brk" style="position: absolute; bottom: 24px; left: 24px; width: 48px; height: 48px; border-bottom: 3px solid #F5F5F3; border-left: 3px solid #F5F5F3; transform-origin: bottom left"></span>
+<span class="brk" style="position: absolute; bottom: 24px; right: 24px; width: 48px; height: 48px; border-bottom: 3px solid #F5F5F3; border-right: 3px solid #F5F5F3; transform-origin: bottom right"></span>
+<div class="hide-sm" style="position: absolute; top: 40px; left: 56px; right: 56px; display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; letter-spacing: 0.1em">
+<span style="display: flex; align-items: center; gap: 8px"><span class="rec" style="width: 9px; height: 9px; border-radius: 50%; background: #FF3B30; display: inline-block"></span>REC <span style="color: #8E8E8E; font-weight: 500; font-variant-numeric: tabular-nums"><span class="tc">00:00:24:00</span></span></span><span>4K · 24P</span>
+</div>
+<div class="hide-sm" style="position: absolute; bottom: 40px; left: 56px; right: 56px; display: flex; justify-content: space-between; font-size: 13px; font-weight: 500; color: #8E8E8E; letter-spacing: 0.08em"><span>ISO 800 · 1/50 · F2.8 · 5600K</span><span>[ SHOWREEL ]</span></div>
+<div style="text-align: center; padding: 24px; display: flex; flex-direction: column; align-items: center; gap: 22px">
+<svg width="140" height="140" viewBox="0 0 100 100" role="img" aria-label="Colance mark"><path class="c-arc" d="M76.21 68.35 A32 32 0 1 1 76.21 31.65" fill="none" stroke="#F5F5F3" stroke-width="16"></path><line class="c-cut" x1="33" y1="38.1" x2="14.8" y2="25.4" stroke="#111113" stroke-width="3.4"></line><circle class="c-dot" cx="82" cy="50" r="9.9" fill="#FF3B30"></circle></svg>
+<p style="margin: 0; font-size: 15px; color: #6E6E73">Your showreel video goes here</p>
+</div>
+</div>
+</section>
+
+<div aria-hidden="true" style="border-top: 1px solid #1C1C1F; border-bottom: 1px solid #1C1C1F; padding: 26px 0; overflow: hidden">
+<div class="marquee" style="font-size: 34px; font-weight: 600; letter-spacing: -0.02em; white-space: nowrap">
+<span style="display: inline-flex; align-items: center; gap: 36px; padding-right: 36px">AD FILMS<span style="width: 12px; height: 12px; border-radius: 50%; background: #FF3B30; display: inline-block"></span></span><span style="display: inline-flex; align-items: center; gap: 36px; padding-right: 36px">EVENT COVERAGE<span style="width: 12px; height: 12px; border-radius: 50%; background: #FF3B30; display: inline-block"></span></span><span style="display: inline-flex; align-items: center; gap: 36px; padding-right: 36px">BRAND SHOOTS<span style="width: 12px; height: 12px; border-radius: 50%; background: #FF3B30; display: inline-block"></span></span><span style="display: inline-flex; align-items: center; gap: 36px; padding-right: 36px">POST-PRODUCTION<span style="width: 12px; height: 12px; border-radius: 50%; background: #FF3B30; display: inline-block"></span></span><span style="display: inline-flex; align-items: center; gap: 36px; padding-right: 36px">COLOUR GRADING<span style="width: 12px; height: 12px; border-radius: 50%; background: #FF3B30; display: inline-block"></span></span><span style="display: inline-flex; align-items: center; gap: 36px; padding-right: 36px">AFTERMOVIES<span style="width: 12px; height: 12px; border-radius: 50%; background: #FF3B30; display: inline-block"></span></span><span style="display: inline-flex; align-items: center; gap: 36px; padding-right: 36px">MOTION GRAPHICS<span style="width: 12px; height: 12px; border-radius: 50%; background: #FF3B30; display: inline-block"></span></span><span style="display: inline-flex; align-items: center; gap: 36px; padding-right: 36px">PRODUCT SHOOTS<span style="width: 12px; height: 12px; border-radius: 50%; background: #FF3B30; display: inline-block"></span></span><span style="display: inline-flex; align-items: center; gap: 36px; padding-right: 36px">AD FILMS<span style="width: 12px; height: 12px; border-radius: 50%; background: #FF3B30; display: inline-block"></span></span><span style="display: inline-flex; align-items: center; gap: 36px; padding-right: 36px">EVENT COVERAGE<span style="width: 12px; height: 12px; border-radius: 50%; background: #FF3B30; display: inline-block"></span></span><span style="display: inline-flex; align-items: center; gap: 36px; padding-right: 36px">BRAND SHOOTS<span style="width: 12px; height: 12px; border-radius: 50%; background: #FF3B30; display: inline-block"></span></span><span style="display: inline-flex; align-items: center; gap: 36px; padding-right: 36px">POST-PRODUCTION<span style="width: 12px; height: 12px; border-radius: 50%; background: #FF3B30; display: inline-block"></span></span><span style="display: inline-flex; align-items: center; gap: 36px; padding-right: 36px">COLOUR GRADING<span style="width: 12px; height: 12px; border-radius: 50%; background: #FF3B30; display: inline-block"></span></span><span style="display: inline-flex; align-items: center; gap: 36px; padding-right: 36px">AFTERMOVIES<span style="width: 12px; height: 12px; border-radius: 50%; background: #FF3B30; display: inline-block"></span></span><span style="display: inline-flex; align-items: center; gap: 36px; padding-right: 36px">MOTION GRAPHICS<span style="width: 12px; height: 12px; border-radius: 50%; background: #FF3B30; display: inline-block"></span></span><span style="display: inline-flex; align-items: center; gap: 36px; padding-right: 36px">PRODUCT SHOOTS<span style="width: 12px; height: 12px; border-radius: 50%; background: #FF3B30; display: inline-block"></span></span>
+</div>
+</div>
+
+<section id="services" style="padding: 96px 0">
+<div class="wrap">
+<p class="reveal" style="margin: 0 0 16px; font-size: 13px; letter-spacing: 0.3em; color: #FF3B30; font-weight: 600">WHAT WE DO</p>
+<h2 class="reveal h2" style="margin: 0 0 56px; font-size: 52px; line-height: 1.1; font-weight: 600; letter-spacing: -0.035em; max-width: 760px">Everything it takes to put your story on screen.</h2>
+<div class="grid4">
+<article class="card reveal" style="background: #121214; border: 1px solid #1F1F23; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><span class="bar"></span>
+<span class="num" style="font-size: 13px; color: #6E6E73; font-weight: 600; letter-spacing: 0.1em; transition: color .3s">01</span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.02em">Production</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A8A8">Ad films, brand films and corporate videos, from concept and script to crew and final cut.</p>
+</article>
+<article class="card reveal" style="background: #121214; border: 1px solid #1F1F23; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><span class="bar"></span>
+<span class="num" style="font-size: 13px; color: #6E6E73; font-weight: 600; letter-spacing: 0.1em; transition: color .3s">02</span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.02em">Events</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A8A8">Concerts, weddings, launches and corporate events, with aftermovies and same-day reels.</p>
+</article>
+<article class="card reveal" style="background: #121214; border: 1px solid #1F1F23; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><span class="bar"></span>
+<span class="num" style="font-size: 13px; color: #6E6E73; font-weight: 600; letter-spacing: 0.1em; transition: color .3s">03</span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.02em">Shoots</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A8A8">Brand, product and campaign photography and video for web, social and print.</p>
+</article>
+<article class="card reveal" style="background: #121214; border: 1px solid #1F1F23; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><span class="bar"></span>
+<span class="num" style="font-size: 13px; color: #6E6E73; font-weight: 600; letter-spacing: 0.1em; transition: color .3s">04</span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.02em">Post-production</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A8A8">Editing, colour grading, sound design and motion graphics that make footage feel finished.</p>
+</article>
+</div>
+</div>
+</section>
+
+<section id="work" style="border-top: 1px solid #1C1C1F; padding: 96px 0">
+<div class="wrap">
+<div class="reveal" style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-bottom: 48px">
+<div>
+<p style="margin: 0 0 16px; font-size: 13px; letter-spacing: 0.3em; color: #FF3B30; font-weight: 600">SELECTED WORK</p>
+<h2 class="h2" style="margin: 0; font-size: 52px; line-height: 1.1; font-weight: 600; letter-spacing: -0.035em">Recent projects</h2>
+</div>
+<a href="https://instagram.com/colancecreative" style="font-size: 15px; font-weight: 500; border-bottom: 1px solid #3A3A3F; padding-bottom: 4px">More on Instagram →</a>
+</div>
+<div class="grid3">
+
+<a href="#work" class="tile reveal" style="display: block">
+<div style="aspect-ratio: 4 / 5; border-radius: 18px; overflow: hidden; position: relative; background: #141416">
+<div class="img" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #6E6E73; font-size: 13px; letter-spacing: 0.2em; font-weight: 600; background: #141416">[ PROJECT IMAGE ]</div>
+<div class="ov" style="position: absolute; inset: 0; background: rgba(10,10,10,0.72); display: flex; align-items: center; justify-content: center"><span style="display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 600; color: #F5F5F3"><span style="width: 10px; height: 10px; border-radius: 50%; background: #FF3B30; display: inline-block"></span>View project</span></div>
+</div>
+<p style="margin: 18px 0 4px; font-size: 13px; color: #8E8E8E; letter-spacing: 0.08em">[CATEGORY] · [YEAR]</p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">[Project name]</h3>
+</a>
+
+<a href="#work" class="tile reveal" style="display: block">
+<div style="aspect-ratio: 4 / 5; border-radius: 18px; overflow: hidden; position: relative; background: #141416">
+<div class="img" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #6E6E73; font-size: 13px; letter-spacing: 0.2em; font-weight: 600; background: #141416">[ PROJECT IMAGE ]</div>
+<div class="ov" style="position: absolute; inset: 0; background: rgba(10,10,10,0.72); display: flex; align-items: center; justify-content: center"><span style="display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 600; color: #F5F5F3"><span style="width: 10px; height: 10px; border-radius: 50%; background: #FF3B30; display: inline-block"></span>View project</span></div>
+</div>
+<p style="margin: 18px 0 4px; font-size: 13px; color: #8E8E8E; letter-spacing: 0.08em">[CATEGORY] · [YEAR]</p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">[Project name]</h3>
+</a>
+
+<a href="#work" class="tile reveal" style="display: block">
+<div style="aspect-ratio: 4 / 5; border-radius: 18px; overflow: hidden; position: relative; background: #141416">
+<div class="img" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #6E6E73; font-size: 13px; letter-spacing: 0.2em; font-weight: 600; background: #141416">[ PROJECT IMAGE ]</div>
+<div class="ov" style="position: absolute; inset: 0; background: rgba(10,10,10,0.72); display: flex; align-items: center; justify-content: center"><span style="display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 600; color: #F5F5F3"><span style="width: 10px; height: 10px; border-radius: 50%; background: #FF3B30; display: inline-block"></span>View project</span></div>
+</div>
+<p style="margin: 18px 0 4px; font-size: 13px; color: #8E8E8E; letter-spacing: 0.08em">[CATEGORY] · [YEAR]</p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">[Project name]</h3>
+</a>
+
+</div>
+</div>
+</section>
+
+<section id="process" style="border-top: 1px solid #1C1C1F; padding: 96px 0">
+<div class="wrap">
+<p class="reveal" style="margin: 0 0 16px; font-size: 13px; letter-spacing: 0.3em; color: #FF3B30; font-weight: 600">HOW WE WORK</p>
+<h2 class="reveal h2" style="margin: 0 0 16px; font-size: 52px; line-height: 1.1; font-weight: 600; letter-spacing: -0.035em">From brief to final cut.</h2>
+<p class="reveal" style="margin: 0 0 48px; font-size: 15px; color: #8E8E8E">Tap a step to scrub the timeline.</p>
+<div style="height: 2px; background: #2A2A2E; margin-bottom: 28px; position: relative">
+<span id="pbar" style="position: absolute; left: 0; top: 0; height: 2px; width: 10%; background: #FF3B30; transition: width .6s cubic-bezier(.2,.7,.2,1)"></span>
+<span id="phead" style="position: absolute; left: 10%; top: -8px; width: 18px; height: 18px; margin-left: -9px; border-radius: 50%; background: #FF3B30; transition: left .6s cubic-bezier(.2,.7,.2,1)"></span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px">
+<button type="button" class="step" data-i="0"><span class="st-time">00:00</span><span class="st-title">Brief</span><span class="st-text">We learn your goal, audience and timeline.</span></button><button type="button" class="step" data-i="1"><span class="st-time">00:01</span><span class="st-title">Pre-production</span><span class="st-text">Concept, script, crew, locations and schedule.</span></button><button type="button" class="step" data-i="2"><span class="st-time">00:02</span><span class="st-title">Shoot</span><span class="st-text">The right team and gear on the day.</span></button><button type="button" class="step" data-i="3"><span class="st-time">00:03</span><span class="st-title">Edit &amp; grade</span><span class="st-text">Story, colour, sound and motion.</span></button><button type="button" class="step" data-i="4"><span class="st-time">00:04</span><span class="st-title">Deliver</span><span class="st-text">Final files for every platform you need.</span></button>
+</div>
+</div>
+</section>
+
+<section id="contact" style="border-top: 1px solid #1C1C1F; padding: 96px 0">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 64px">
+<div class="reveal" style="flex: 1 1 380px; min-width: 0">
+<p style="margin: 0 0 16px; font-size: 13px; letter-spacing: 0.3em; color: #FF3B30; font-weight: 600">CONTACT</p>
+<h2 class="h2" style="margin: 0 0 24px; font-size: 52px; line-height: 1.1; font-weight: 600; letter-spacing: -0.035em">Got a project? Let's roll.</h2>
+<p style="margin: 0 0 40px; font-size: 17px; line-height: 1.6; color: #A8A8A8; max-width: 440px">Tell us what you're planning and we'll get back to you with ideas, a plan and a quote.</p>
+<div style="display: flex; flex-direction: column; gap: 22px">
+<div><p style="margin: 0 0 4px; font-size: 12px; letter-spacing: 0.25em; color: #8E8E8E; font-weight: 600">EMAIL</p><a href="mailto:hello@colance.in" style="font-size: 22px; font-weight: 500">hello@colance.in</a></div>
+<div><p style="margin: 0 0 4px; font-size: 12px; letter-spacing: 0.25em; color: #8E8E8E; font-weight: 600">PHONE</p><a href="tel:+918848138055" style="font-size: 22px; font-weight: 500">+91 88481 38055</a></div>
+<div><p style="margin: 0 0 4px; font-size: 12px; letter-spacing: 0.25em; color: #8E8E8E; font-weight: 600">INSTAGRAM</p><a href="https://instagram.com/colancecreative" style="font-size: 22px; font-weight: 500">@colancecreative</a></div>
+</div>
+</div>
+<form class="reveal" style="flex: 1 1 420px; min-width: 0; background: #121214; border: 1px solid #1F1F23; border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 20px; box-sizing: border-box">
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="n" style="font-size: 14px; color: #A8A8A8">Name</label><input id="n" type="text" placeholder="Your name"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="e" style="font-size: 14px; color: #A8A8A8">Email or phone</label><input id="e" type="text" placeholder="How can we reach you?"></div>
+<fieldset style="border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
+<legend style="font-size: 14px; color: #A8A8A8; padding: 0; margin-bottom: 10px">What do you need?</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<button type="button" class="pill on" data-t="Ad film / production" aria-pressed="true">Ad film / production</button><button type="button" class="pill" data-t="Event coverage" aria-pressed="false">Event coverage</button><button type="button" class="pill" data-t="Brand or product shoot" aria-pressed="false">Brand or product shoot</button><button type="button" class="pill" data-t="Post-production" aria-pressed="false">Post-production</button>
+</div>
+</fieldset>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="m" style="font-size: 14px; color: #A8A8A8">Tell us about it</label><textarea id="m" rows="4" placeholder="Dates, location, budget, ideas…"></textarea></div>
+<a id="send" href="mailto:hello@colance.in?subject=Project%20enquiry%3A%20Ad%20film%20%2F%20production" class="btn btn-red" style="background: #FF3B30; color: #FFFFFF">Send enquiry →</a>
+</form>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #1C1C1F; padding: 40px 0">
+<div class="wrap" style="display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; font-size: 14px; color: #8E8E8E">
+<span style="display: flex; align-items: center; gap: 10px"><svg width="22" height="22" viewBox="0 0 100 100" aria-hidden="true"><path d="M76.21 68.35 A32 32 0 1 1 76.21 31.65" fill="none" stroke="#F5F5F3" stroke-width="16"></path><line x1="33" y1="38.1" x2="14.8" y2="25.4" stroke="#0A0A0A" stroke-width="3.4"></line><circle cx="82" cy="50" r="9.9" fill="#FF3B30"></circle></svg><span style="color: #F5F5F3; font-weight: 600; font-size: 17px; letter-spacing: -0.03em">colance</span></span>
+<span style="letter-spacing: 0.2em; font-size: 12px; font-weight: 600">SHOOTS · EVENTS · POST-PRODUCTION</span>
+<span>© 2026 Colance</span>
+</div>
+</footer>
+</div>
+
+<script>
+(function(){
+  var t0=Date.now(),tcs=document.querySelectorAll('.tc');
+  function p(n){return String(n).padStart(2,'0')}
+  setInterval(function(){var f=Math.floor((Date.now()-t0)/(1000/24)),s=Math.floor(f/24)+24,m=Math.floor(s/60),v='00:'+p(m%60)+':'+p(s%60)+':'+p(f%24);tcs.forEach(function(e){e.textContent=v})},125);
+  var steps=[].slice.call(document.querySelectorAll('.step')),bar=document.getElementById('pbar'),head=document.getElementById('phead'),cur=0,manual=false;
+  function go(i){cur=i;steps.forEach(function(b,k){b.classList.toggle('on',k===i)});var pc=((i+0.5)/steps.length*100).toFixed(1)+'%';bar.style.width=pc;head.style.left=pc;}
+  steps.forEach(function(b,k){b.addEventListener('click',function(){manual=true;go(k)})});go(0);
+  setInterval(function(){if(!manual)go((cur+1)%steps.length)},2600);
+  var pills=[].slice.call(document.querySelectorAll('.pill')),send=document.getElementById('send');
+  pills.forEach(function(b){b.addEventListener('click',function(){pills.forEach(function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false')});b.classList.add('on');b.setAttribute('aria-pressed','true');send.href='mailto:hello@colance.in?subject='+encodeURIComponent('Project enquiry: '+b.dataset.t);})});
+})();
+</script>
+</body>
+</html>
